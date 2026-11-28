@@ -11,6 +11,12 @@ lähdekoodi on erillisessä yksityisessä repossa.
 
 > **Testiversio.** Sovellus ei ole Google Playssä. **Tämä ei ole Ilmatieteen laitoksen
 > sovellus**, vaan sen avointa dataa käyttävä harrastusprojekti.
+>
+> **iPhonelle:** sama sääkello Scriptable-widgettinä: [saakortit-iphone](https://github.com/19115953/saakortit-iphone).
+
+<img src="screenshots/samsung-saakello.png" width="340" alt="Sääkortti-widget Samsung-puhelimessa: Joensuu −2,9°, läpinäkyvä tausta, sääkello seuraaville 12 tunnille ja sen alla neljä seuraavaa päivää">
+
+*Sääkello Samsung-puhelimessa (versio 0.4.1, läpinäkyvä tausta, korkea widget). Joensuu la 28.11.2026 klo 19.32.*
 
 | Läpikuultava tausta | Läpinäkyvä tausta | Tunnit |
 |---|---|---|
@@ -135,7 +141,7 @@ mieluiten kuvakaappaus.
 
 ## In English
 
-A home-screen weather widget for Finland. Each widget shows one place with one
+A home-screen weather widget for Finland (iPhone version: [saakortit-iphone](https://github.com/19115953/saakortit-iphone)). Each widget shows one place with one
 view (weather clock / now / hourly / 3 days / 10 days; the clock shows the next 12 hours
 as a clock face with temperatures as the hour values and place-exact day/night), and you can add several widgets for the same
 place. Data: the nearest weather station's observation plus FMI's edited forecast, from

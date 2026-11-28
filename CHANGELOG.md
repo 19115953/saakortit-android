@@ -1,5 +1,15 @@
 # Muutokset / Changelog
 
+## 0.4.1 – 2026-11-28
+
+- **Isompi kello:** kello ulottuu widgetin reunasta reunaan ja täyttää kuvansa kehää myöten,
+  kuten vartit-widgetissä (noin 10 % isompi).
+- **Päivät kellon alla:** vain päivän ylin lämpötila (kaksi lukua oli sekava), isompi symboli
+  ja luku.
+
+*Bigger clock (edge to edge, cropped to the rim). The day strip shows only the day's highest
+temperature.*
+
 ## 0.4.0 – 2026-11-28
 
 - **Seuraavat päivät kellon alla:** kun widget on korkeampi kuin kello tarvitsee, kellon

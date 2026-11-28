@@ -20,7 +20,7 @@ lähdekoodi on erillisessä yksityisessä repossa.
 
 <img src="screenshots/saakello-paivat.png" width="300" alt="Korkea sääkello-widget läpinäkyvällä taustalla: kellon alla seuraavat neljä päivää symboleineen ja lämpötiloineen">
 
-*Korkea widget (0.4.0): kellon alle mahtuvat seuraavat päivät.*
+*Korkea widget (0.4.1): kellon alle mahtuvat seuraavat päivät, kunkin päivän ylin lämpötila.*
 
 ### Sääkellon lukeminen
 

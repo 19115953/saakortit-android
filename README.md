@@ -43,6 +43,14 @@ lähdekoodi on erillisessä yksityisessä repossa.
   | <img src="screenshots/palkit-lampenee.png" width="230" alt="Palkit sinisestä oranssin kautta vaaleansiniseen"> | <img src="screenshots/palkit-kylmenee.png" width="230" alt="Palkit sisäänpäin oranssista sinisen kautta"> |
 
   *Esimerkkikellot simuloidulla datalla.*
+- **Tuulinuoli** keskikiekon ympärillä (0.6.0): kärki osoittaa, minne tuuli puhaltaa seuraavien
+  12 tunnin aikana, ja vastakkaisen puolen kuplassa on keskituuli (m/s). Väri: tavallinen alle
+  8 m/s, turkoosi 8–13, violetti 14 tai yli. Kääntyvä tuuli piirretään haaleana. Alle 2 m/s
+  kiekon ympärillä on kaksoisrengas (tyyntä).
+
+  <img src="screenshots/tuuli-myrsky.png" width="230" alt="Sääkello syysmyrskyssä: violetti tuulinuoli osoittaa koilliseen, kuplassa 16 m/s">
+
+  *Simuloitu syysmyrsky: lounaistuuli 16 m/s.*
 - **Tumma tausta on yö** juuri tällä paikalla, hämärä liukuu vaaleasta tummaan.
 - **Klo 12:n kohdalla** on aurinko (keskipäivä) tai kuu oikeassa vaiheessaan (keskiyö,
   vieressä uuden päivän nimi). Kaamoksessa aurinko on horisontin alla, yöttömänä yönä
@@ -147,7 +155,7 @@ mieluiten kuvakaappaus.
 
 A home-screen weather widget for Finland (iPhone version: [saakortit-iphone](https://github.com/19115953/saakortit-iphone)). Each widget shows one place with one
 view (weather clock / now / hourly / 3 days / 10 days; the clock shows the next 12 hours
-as a clock face with temperatures as the hour values and place-exact day/night), and you can add several widgets for the same
+as a clock face with temperatures as the hour values, place-exact day/night and the 12-hour wind as an arrow with the mean speed in a bubble), and you can add several widgets for the same
 place. Data: the nearest weather station's observation plus FMI's edited forecast, from
 the **Finnish Meteorological Institute's open data** (CC BY 4.0). **This is not an
 FMI app.** This repo only distributes the APK; the source is private.

@@ -20,13 +20,13 @@ lähdekoodi on erillisessä yksityisessä repossa.
 
 | Läpikuultava tausta | Läpinäkyvä tausta | Tunnit |
 |---|---|---|
-| <img src="screenshots/saakello-lapikuultava.png" width="280" alt="Sääkello-widget läpikuultavalla taustalla: Helsinki 0,3°, seuraavat 12 tuntia kellotauluna, yö tummana ja kuu klo 12:n kohdalla"> | <img src="screenshots/saakello-lapinakyva.png" width="280" alt="Sama sääkello ilman taustaa: valkoinen teksti varjolla taustakuvan päällä"> | <img src="screenshots/tunnit.png" width="280" alt="Tunnit-widget: seuraavat tunnit symboleineen, lämpötiloineen, tuulineen ja kuvauksineen"> |
+| <img src="screenshots/saakello-lapikuultava.png" width="280" alt="Sääkello-widget läpikuultavalla taustalla: Helsinki 0,8°, seuraavat 12 tuntia kellotauluna, yö tummana, aurinko klo 12:n kohdalla ja tuulinuoli itään, kuplassa 4 m/s"> | <img src="screenshots/saakello-lapinakyva.png" width="280" alt="Sama sääkello ilman taustaa: valkoinen teksti varjolla taustakuvan päällä"> | <img src="screenshots/tunnit.png" width="280" alt="Tunnit-widget: seuraavat tunnit symboleineen, lämpötiloineen, tuulineen ja kuvauksineen"> |
 
-*Kuvakaappaukset versioista 0.3.0 ja 0.2.0 (Android-emulaattori, 28.11.2026).*
+*Kuvakaappaukset: sääkello 0.6.0, tunnit 0.2.0 (Android-emulaattori, 28.11.2026).*
 
 <img src="screenshots/saakello-paivat.png" width="300" alt="Korkea sääkello-widget läpinäkyvällä taustalla: kellon alla seuraavat neljä päivää symboleineen ja lämpötiloineen">
 
-*Korkea widget (0.4.1): kellon alle mahtuvat seuraavat päivät, kunkin päivän ylin lämpötila.*
+*Korkea widget (0.6.0): kellon alle mahtuvat seuraavat päivät, kunkin päivän ylin lämpötila.*
 
 ### Sääkellon lukeminen
 

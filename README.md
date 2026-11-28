@@ -101,6 +101,10 @@ vuoksi. Avaa puhelimen *Asetukset* → *Sovellukset* → **Sääkortit** → *Ak
 
 ## Päivitys
 
+> **Versiosta 0.5.0 alkaen sovelluksella on uusi tunnus.** Jos puhelimessa on versio 0.1.0–0.4.2,
+> poista se ensin (paina kuvaketta pitkään → *Poista asennus*), asenna uusi ja lisää widgetit
+> uudelleen. Sen jälkeen päivitykset asentuvat taas vanhan päälle.
+
 Lataa uusi APK samasta linkistä ja asenna se vanhan päälle. Widgetit ja niiden
 asetukset säilyvät. (Sovellus ei päivity itsestään.)
 
@@ -150,6 +154,8 @@ FMI app.** This repo only distributes the APK; the source is private.
 
 - **Download (always the latest):** <https://github.com/19115953/saakortit-android/releases/latest/download/saakortit.apk>
 - **Requires** Android 8.0+.
+- **Upgrading from 0.1.0–0.4.2:** 0.5.0 has a new app id; uninstall the old app first, then
+  install and add the widgets again.
 - **Install:** open the APK and allow installs from your browser or file manager.
   Google Play Protect will likely warn that it doesn't know the app: tap *More
   details* → *Install without scanning*. Then long-press the home screen →

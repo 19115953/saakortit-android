@@ -1,12 +1,20 @@
 # Muutokset / Changelog
 
+## 0.5.0 – 2026-11-28
+
+- **Uusi sovellustunnus `fi.vartit.saakortit`.** Android pitää tätä uutena sovelluksena, joten
+  **poista ensin vanha Sääkortit** (versiot 0.1.0–0.4.2) ja asenna tämä. Lisää widgetit sen jälkeen
+  uudelleen. Muuten sama kuin 0.4.2.
+- Napautuksen linkki menee osoitteeseen saa.vartit.fi.
+
+*New application id `fi.vartit.saakortit`: Android treats it as a new app, so uninstall the old
+Sääkortit (0.1.0–0.4.2) first, install this one and add the widgets again. Otherwise the same as 0.4.2.*
+
 ## 0.4.2 – 2026-11-28
 
-- Sivuston uusi osoite on **saa.vartit.fi**: widgetin napautus ja ohjeteksti avaavat sen. Vanha
-  osoite saa.hittoon.fi ohjaa uuteen, joten myös vanhemmat versiot toimivat.
+- Sivuston uusi osoite on **saa.vartit.fi**: widgetin napautus ja ohjeteksti avaavat sen.
 
-*The web page moved to saa.vartit.fi; the widget's tap link and help text use it. The old address
-redirects.*
+*The web page moved to saa.vartit.fi; the widget's tap link and help text use it.*
 
 ## 0.4.1 – 2026-11-28
 

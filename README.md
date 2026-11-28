@@ -3,7 +3,7 @@
 Aloitusnäytön widget, joka näyttää yhden paikan sään: **sääkellona** (seuraavat 12 tuntia
 kellotauluna), nyt, tunneittain, 3 tai 10 päivää. Jokaisella widgetillä on oma paikka ja näkymä, ja samalle paikalle voi
 tehdä useita widgettejä (esim. tunnit ja 10 päivää). Sama sää kuin
-[saa.hittoon.fi](https://saa.hittoon.fi):ssä. Tiedot tulevat **Ilmatieteen laitoksen
+[saa.vartit.fi](https://saa.vartit.fi):ssä. Tiedot tulevat **Ilmatieteen laitoksen
 avoimesta datasta**: lähimmän sääaseman havainto ja meteorologin muokkaama ennuste.
 
 Tämä repo on pelkkä **jakelukanava**: täältä ladataan valmis APK. Sovelluksen
@@ -87,7 +87,7 @@ Vaatii Android 8.0:n tai uudemman.
   reunoista. Rivejä näkyy niin monta kuin mahtuu.
 - **Asetusten muutos:** paina widgettiä pitkään ja napauta kynäkuvaketta (Android 12+).
   Vanhemmissa Androideissa poista widget ja lisää uusi.
-- **Napautus** avaa saman paikan sään selaimessa (saa.hittoon.fi).
+- **Napautus** avaa saman paikan sään selaimessa (saa.vartit.fi).
 - Lämpötila on lähimmän sääaseman viimeisin havainto (asema ja aika näkyvät
   widgetissä). Jos asemaa ei ole lähellä, näytetään ennuste.
 - Tiedot päivittyvät noin puolen tunnin välein. Sovelluksen **Päivitä nyt** -painike

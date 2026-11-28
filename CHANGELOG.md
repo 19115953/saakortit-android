@@ -1,5 +1,13 @@
 # Muutokset / Changelog
 
+## 0.4.2 – 2026-11-28
+
+- Sivuston uusi osoite on **saa.vartit.fi**: widgetin napautus ja ohjeteksti avaavat sen. Vanha
+  osoite saa.hittoon.fi ohjaa uuteen, joten myös vanhemmat versiot toimivat.
+
+*The web page moved to saa.vartit.fi; the widget's tap link and help text use it. The old address
+redirects.*
+
 ## 0.4.1 – 2026-11-28
 
 - **Isompi kello:** kello ulottuu widgetin reunasta reunaan ja täyttää kuvansa kehää myöten,

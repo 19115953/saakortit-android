@@ -12,11 +12,11 @@ lähdekoodi on erillisessä yksityisessä repossa.
 > **Testiversio.** Sovellus ei ole Google Playssä. **Tämä ei ole Ilmatieteen laitoksen
 > sovellus**, vaan sen avointa dataa käyttävä harrastusprojekti.
 
-| Sääkello | Sääkello, tumma tila | Tunnit |
+| Läpikuultava tausta | Läpinäkyvä tausta | Tunnit |
 |---|---|---|
-| <img src="screenshots/saakello.png" width="280" alt="Sääkello-widget: Helsinki −0,3°, seuraavat 12 tuntia kellotauluna, lämpötilat numeroina, symbolit sisäkehällä, yö tummana taustana ja kuu klo 12:n kohdalla"> | <img src="screenshots/saakello-tumma.png" width="280" alt="Sama sääkello tummassa tilassa"> | <img src="screenshots/tunnit.png" width="280" alt="Tunnit-widget: seuraavat tunnit symboleineen, lämpötiloineen, tuulineen ja kuvauksineen"> |
+| <img src="screenshots/saakello-lapikuultava.png" width="280" alt="Sääkello-widget läpikuultavalla taustalla: Helsinki 0,3°, seuraavat 12 tuntia kellotauluna, yö tummana ja kuu klo 12:n kohdalla"> | <img src="screenshots/saakello-lapinakyva.png" width="280" alt="Sama sääkello ilman taustaa: valkoinen teksti varjolla taustakuvan päällä"> | <img src="screenshots/tunnit.png" width="280" alt="Tunnit-widget: seuraavat tunnit symboleineen, lämpötiloineen, tuulineen ja kuvauksineen"> |
 
-*Kuvakaappaukset versiosta 0.2.0 (Android-emulaattori, 28.11.2026 klo 18.20).*
+*Kuvakaappaukset versioista 0.3.0 ja 0.2.0 (Android-emulaattori, 28.11.2026).*
 
 ### Sääkellon lukeminen
 
@@ -24,8 +24,15 @@ lähdekoodi on erillisessä yksityisessä repossa.
   myötäpäivään. Kapea **sauma** juuri ennen nuolta kertoo, mihin asti kello ulottuu (esim. *su 6.30*).
 - **Ulkokehän luvut** ovat kunkin tunnin lämpötilat kuin kellon numerot: sininen pakkasta,
   oranssi plussaa. **Sisäkehällä** on saman tunnin sääsymboli.
-- **Palkit** keskellä: ulospäin = lämpimämpi kuin nyt (oranssi), sisäänpäin = kylmempi
-  (sininen). Keskellä on nykyinen lämpötila.
+- **Palkit** keskellä: ulospäin = lämpimämpi kuin nyt, sisäänpäin = kylmempi. Keskellä on
+  nykyinen lämpötila. Palkin väri liukuu keskirenkaalta päähän: nykyisen lämpötilan väri →
+  muutoksen suunta (oranssi lämpenee, sininen kylmenee) → ennustetun tunnin lämpötilan väri.
+
+  | Lämpenee pakkasella (−13 → −2) | Kylmenee plussalta (+3 → −4) |
+  |---|---|
+  | <img src="screenshots/palkit-lampenee.png" width="230" alt="Palkit sinisestä oranssin kautta vaaleansiniseen"> | <img src="screenshots/palkit-kylmenee.png" width="230" alt="Palkit sisäänpäin oranssista sinisen kautta"> |
+
+  *Esimerkkikellot simuloidulla datalla.*
 - **Tumma tausta on yö** juuri tällä paikalla, hämärä liukuu vaaleasta tummaan.
 - **Klo 12:n kohdalla** on aurinko (keskipäivä) tai kuu oikeassa vaiheessaan (keskiyö,
   vieressä uuden päivän nimi). Kaamoksessa aurinko on horisontin alla, yöttömänä yönä
@@ -64,6 +71,8 @@ Vaatii Android 8.0:n tai uudemman.
 
 - **Näkymät:** *Sääkello* (oletus), *Nyt* (vain nykyinen sää), *Tunnit*, *3 päivää*
   (huomisesta alkaen illalla), *10 päivää*.
+- **Tausta:** *Läpikuultava* (oletus), *Peittävä* tai *Läpinäkyvä* (valkoinen teksti varjolla;
+  sopii tummille taustakuville). Valitaan widgetin asetuksissa.
 - **Koko:** widgetin kokoa voi muuttaa painamalla sitä pitkään ja vetämällä
   reunoista. Rivejä näkyy niin monta kuin mahtuu.
 - **Asetusten muutos:** paina widgettiä pitkään ja napauta kynäkuvaketta (Android 12+).

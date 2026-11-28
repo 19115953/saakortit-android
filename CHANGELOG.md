@@ -1,5 +1,18 @@
 # Muutokset / Changelog
 
+## 0.3.0 – 2026-11-28
+
+- **Palkkien väri liukuu nykyhetkestä ennusteeseen:** keskirenkaan kohdalla nykyisen
+  lämpötilan väri, keskellä muutoksen suunta (oranssi lämpenee, sininen kylmenee), päässä
+  ennustetun tunnin lämpötilan väri. Pakkasella lämpenevä palkki on siis sininen → oranssi →
+  vaaleampi sininen: lämpenee, mutta pysyy pakkasella.
+- **Taustan valinta** widgettiä lisättäessä (ja kynäkuvakkeesta): *Läpikuultava* (oletus,
+  myös vanhoille widgeteille), *Peittävä* tai *Läpinäkyvä* (valkoinen teksti varjolla).
+
+*Bars now shade from now to the forecast: the current temperature's colour at the ring, the
+direction of change in the middle, and the forecast hour's colour at the end. New background
+choice per widget: semi-transparent (default), solid, or transparent with white text.*
+
 ## 0.2.0 – 2026-11-28
 
 - **Sääkello**, uusi oletusnäkymä: seuraavat 12 tuntia kellotauluna, kuten vartit.fi:n

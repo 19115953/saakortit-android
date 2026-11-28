@@ -1,7 +1,7 @@
 # Sääkortit – sää aloitusnäytölle (Android)
 
-Aloitusnäytön widget, joka näyttää yhden paikan sään: nyt, tunneittain, 3 tai
-10 päivää. Jokaisella widgetillä on oma paikka ja näkymä, ja samalle paikalle voi
+Aloitusnäytön widget, joka näyttää yhden paikan sään: **sääkellona** (seuraavat 12 tuntia
+kellotauluna), nyt, tunneittain, 3 tai 10 päivää. Jokaisella widgetillä on oma paikka ja näkymä, ja samalle paikalle voi
 tehdä useita widgettejä (esim. tunnit ja 10 päivää). Sama sää kuin
 [saa.hittoon.fi](https://saa.hittoon.fi):ssä. Tiedot tulevat **Ilmatieteen laitoksen
 avoimesta datasta**: lähimmän sääaseman havainto ja meteorologin muokkaama ennuste.
@@ -12,11 +12,28 @@ lähdekoodi on erillisessä yksityisessä repossa.
 > **Testiversio.** Sovellus ei ole Google Playssä. **Tämä ei ole Ilmatieteen laitoksen
 > sovellus**, vaan sen avointa dataa käyttävä harrastusprojekti.
 
-| Tunnit | 3 päivää | 10 päivää (tumma tila) |
+| Sääkello | Sääkello, tumma tila | Tunnit |
 |---|---|---|
-| <img src="screenshots/tunnit.png" width="280" alt="Tunnit-widget: Helsinki −1,1°, lähimmän aseman havainto ja seuraavat tunnit symboleineen, lämpötiloineen ja tuulineen"> | <img src="screenshots/3-paivaa.png" width="280" alt="3 päivää -widget: huominen yöstä iltaan neljänä aikana, sen jälkeiset päivät riveinä"> | <img src="screenshots/10-paivaa-tumma.png" width="280" alt="10 päivää -widget tummassa tilassa: päivät riveinä, ylin ja alin lämpötila, sade ja tuuli"> |
+| <img src="screenshots/saakello.png" width="280" alt="Sääkello-widget: Helsinki −0,3°, seuraavat 12 tuntia kellotauluna, lämpötilat numeroina, symbolit sisäkehällä, yö tummana taustana ja kuu klo 12:n kohdalla"> | <img src="screenshots/saakello-tumma.png" width="280" alt="Sama sääkello tummassa tilassa"> | <img src="screenshots/tunnit.png" width="280" alt="Tunnit-widget: seuraavat tunnit symboleineen, lämpötiloineen, tuulineen ja kuvauksineen"> |
 
-*Kuvakaappaukset versiosta 0.1.0 (Android-emulaattori, 28.11.2026).*
+*Kuvakaappaukset versiosta 0.2.0 (Android-emulaattori, 28.11.2026 klo 18.20).*
+
+### Sääkellon lukeminen
+
+- Kello kattaa seuraavat 12 tuntia. **Nuolenkärki** reunalla on nyt, ja siitä edetään
+  myötäpäivään. Kapea **sauma** juuri ennen nuolta kertoo, mihin asti kello ulottuu (esim. *su 6.30*).
+- **Ulkokehän luvut** ovat kunkin tunnin lämpötilat kuin kellon numerot: sininen pakkasta,
+  oranssi plussaa. **Sisäkehällä** on saman tunnin sääsymboli.
+- **Palkit** keskellä: ulospäin = lämpimämpi kuin nyt (oranssi), sisäänpäin = kylmempi
+  (sininen). Keskellä on nykyinen lämpötila.
+- **Tumma tausta on yö** juuri tällä paikalla, hämärä liukuu vaaleasta tummaan.
+- **Klo 12:n kohdalla** on aurinko (keskipäivä) tai kuu oikeassa vaiheessaan (keskiyö,
+  vieressä uuden päivän nimi). Kaamoksessa aurinko on horisontin alla, yöttömänä yönä
+  horisontin yllä.
+
+<img src="screenshots/3-paivaa.png" width="250" alt="3 päivää -widget"> <img src="screenshots/10-paivaa-tumma.png" width="250" alt="10 päivää -widget tummassa tilassa">
+
+*3 päivää ja 10 päivää (kuvat versiosta 0.1.0).*
 
 ## Lataus
 
@@ -45,8 +62,8 @@ Vaatii Android 8.0:n tai uudemman.
 
 ### Käyttö
 
-- **Näkymät:** *Nyt* (vain nykyinen sää), *Tunnit*, *3 päivää* (huomisesta alkaen
-  illalla), *10 päivää*.
+- **Näkymät:** *Sääkello* (oletus), *Nyt* (vain nykyinen sää), *Tunnit*, *3 päivää*
+  (huomisesta alkaen illalla), *10 päivää*.
 - **Koko:** widgetin kokoa voi muuttaa painamalla sitä pitkään ja vetämällä
   reunoista. Rivejä näkyy niin monta kuin mahtuu.
 - **Asetusten muutos:** paina widgettiä pitkään ja napauta kynäkuvaketta (Android 12+).
@@ -106,7 +123,8 @@ mieluiten kuvakaappaus.
 ## In English
 
 A home-screen weather widget for Finland. Each widget shows one place with one
-view (now / hourly / 3 days / 10 days), and you can add several widgets for the same
+view (weather clock / now / hourly / 3 days / 10 days; the clock shows the next 12 hours
+as a clock face with temperatures as the hour values and place-exact day/night), and you can add several widgets for the same
 place. Data: the nearest weather station's observation plus FMI's edited forecast, from
 the **Finnish Meteorological Institute's open data** (CC BY 4.0). **This is not an
 FMI app.** This repo only distributes the APK; the source is private.

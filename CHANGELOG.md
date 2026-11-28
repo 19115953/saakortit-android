@@ -1,5 +1,22 @@
 # Muutokset / Changelog
 
+## 0.2.0 – 2026-11-28
+
+- **Sääkello**, uusi oletusnäkymä: seuraavat 12 tuntia kellotauluna, kuten vartit.fi:n
+  hintakello. Lämpötilat ovat kellotaulun numeroina ja sääsymbolit niiden sisäpuolella.
+  Palkit näyttävät muutoksen nykyhetkestä: oranssi on lämpimämpi, sininen kylmempi.
+  Yö ja päivä lasketaan auringon korkeudesta juuri widgetin paikalle. Klo 12:n kohdalla
+  on aurinko tai kuu oikeassa vaiheessaan; kaamoksessa aurinko on horisontin alla, ja
+  keskiyön auringon aikaan aurinko on horisontin yllä. Kapea sauma kertoo, mihin asti
+  kello ulottuu. Tumma tila vaihtuu heti puhelimen teeman mukana.
+- Isompi teksti kaikissa näkymissä; rivit käyttävät koko leveyden.
+
+*New default view "Sääkello": the next 12 hours as a clock face, like vartit.fi's price
+clock. Temperatures are the hour values, with the weather symbols inside them. Bars show
+the change from now (orange warmer, blue colder). Day and night are computed for the
+widget's own place. A sun or moon (real phase) sits at 12 o'clock, with polar night and
+midnight sun handled, and a seam shows the end time. Bigger text in all views.*
+
 ## 0.1.0 – 2026-11-28
 
 - Ensimmäinen versio. Widget, jolla on oma paikka ja näkymä (Nyt / Tunnit /

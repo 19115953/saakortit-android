@@ -1,0 +1,123 @@
+# Sääkortit – sää aloitusnäytölle (Android)
+
+Aloitusnäytön widget, joka näyttää yhden paikan sään: nyt, tunneittain, 3 tai
+10 päivää. Jokaisella widgetillä on oma paikka ja näkymä, ja samalle paikalle voi
+tehdä useita widgettejä (esim. tunnit ja 10 päivää). Sama sää kuin
+[saa.hittoon.fi](https://saa.hittoon.fi):ssä. Tiedot tulevat **Ilmatieteen laitoksen
+avoimesta datasta**: lähimmän sääaseman havainto ja meteorologin muokkaama ennuste.
+
+Tämä repo on pelkkä **jakelukanava**: täältä ladataan valmis APK. Sovelluksen
+lähdekoodi on erillisessä yksityisessä repossa.
+
+> **Testiversio.** Sovellus ei ole Google Playssä. **Tämä ei ole Ilmatieteen laitoksen
+> sovellus**, vaan sen avointa dataa käyttävä harrastusprojekti.
+
+| Tunnit | 3 päivää | 10 päivää (tumma tila) |
+|---|---|---|
+| <img src="screenshots/tunnit.png" width="280" alt="Tunnit-widget: Helsinki −1,1°, lähimmän aseman havainto ja seuraavat tunnit symboleineen, lämpötiloineen ja tuulineen"> | <img src="screenshots/3-paivaa.png" width="280" alt="3 päivää -widget: huominen yöstä iltaan neljänä aikana, sen jälkeiset päivät riveinä"> | <img src="screenshots/10-paivaa-tumma.png" width="280" alt="10 päivää -widget tummassa tilassa: päivät riveinä, ylin ja alin lämpötila, sade ja tuuli"> |
+
+*Kuvakaappaukset versiosta 0.1.0 (Android-emulaattori, 28.11.2026).*
+
+## Lataus
+
+**Uusin versio:** <https://github.com/19115953/saakortit-android/releases/latest/download/saakortit.apk>
+
+Linkki osoittaa aina uusimpaan versioon. Kaikki versiot ja muutokset:
+[Releases](https://github.com/19115953/saakortit-android/releases) ja [CHANGELOG.md](CHANGELOG.md).
+
+Vaatii Android 8.0:n tai uudemman.
+
+## Asennus
+
+1. Avaa yllä oleva latauslinkki puhelimella.
+2. Avaa ladattu `saakortit.apk` (ilmoituksesta tai Lataukset-kansiosta).
+3. Puhelin kysyy lupaa asentaa sovelluksia tästä lähteestä (selain tai
+   tiedostonhallinta). Salli se ja palaa takaisin. Tämä on normaalia, kun
+   sovellus ei tule Play-kaupasta.
+4. Google Play Protect varoittaa todennäköisesti, ettei se tunne sovellusta.
+   Paina **Lisätietoja** → **Asenna ilman skannaamista**. (Myös *Skannaa sovellus*
+   käy, mutta se voi kestää hetken.)
+5. Lisää widget: paina aloitusnäyttöä pitkään → *Widgetit* → **Sääkortit**, ja vedä
+   *Sääkortti* aloitusnäytölle. (Widgettihaku ei välttämättä löydä sanaa "sää";
+   kirjoita hakuun pelkkä **S** tai selaa listaa.)
+6. Esiin tulee asetusikkuna: kirjoita paikka (esim. *Kilpisjärvi* tai *Levi,Kittilä*)
+   tai paina **Käytä nykyistä sijaintia**, valitse näkymä ja paina **Lisää widget**.
+
+### Käyttö
+
+- **Näkymät:** *Nyt* (vain nykyinen sää), *Tunnit*, *3 päivää* (huomisesta alkaen
+  illalla), *10 päivää*.
+- **Koko:** widgetin kokoa voi muuttaa painamalla sitä pitkään ja vetämällä
+  reunoista. Rivejä näkyy niin monta kuin mahtuu.
+- **Asetusten muutos:** paina widgettiä pitkään ja napauta kynäkuvaketta (Android 12+).
+  Vanhemmissa Androideissa poista widget ja lisää uusi.
+- **Napautus** avaa saman paikan sään selaimessa (saa.hittoon.fi).
+- Lämpötila on lähimmän sääaseman viimeisin havainto (asema ja aika näkyvät
+  widgetissä). Jos asemaa ei ole lähellä, näytetään ennuste.
+- Tiedot päivittyvät noin puolen tunnin välein. Sovelluksen **Päivitä nyt** -painike
+  hakee heti.
+
+### Jos widget ei päivity
+
+Jotkin puhelimet (erityisesti Samsung) voivat nukuttaa sovelluksia virransäästön
+vuoksi. Avaa puhelimen *Asetukset* → *Sovellukset* → **Sääkortit** → *Akku* →
+**Ei rajoituksia**.
+
+## Päivitys
+
+Lataa uusi APK samasta linkistä ja asenna se vanhan päälle. Widgetit ja niiden
+asetukset säilyvät. (Sovellus ei päivity itsestään.)
+
+## Tietosuoja
+
+- Sovellus hakee säätiedot vain Ilmatieteen laitoksen avoimesta rajapinnasta
+  (`opendata.fmi.fi`). Kysely sisältää widgetin paikan koordinaatit, ei muuta.
+- **Sijainti** kysytään vain, jos painat *Käytä nykyistä sijaintia*. Silloin haetaan
+  yksi karkea sijainti (pyöristettynä noin 1 km:iin), josta haetaan lähimmän paikan
+  nimi. Sovellus ei seuraa sijaintia taustalla.
+- Ei mainoksia, ei analytiikkaa, ei kirjautumista.
+- Käyttöoikeudet: internet, verkon tila ja karkea sijainti (vain asetusikkunassa).
+
+## Lähteet ja lisenssit
+
+- Sää- ja havaintotiedot: [Ilmatieteen laitos, avoin data](https://www.ilmatieteenlaitos.fi/avoin-data),
+  CC BY 4.0. Widgetissä näkyvä FMI O DATA -merkki on Ilmatieteen laitoksen
+  avoimen datan merkki.
+- Sääsymbolit: Ilmatieteen laitos ([fmidev/opendata-resources](https://github.com/fmidev/opendata-resources)), MIT.
+
+## Tarkistus (vapaaehtoinen)
+
+Jokaisen julkaisun mukana on `SHA256SUMS`. Kaikki versiot on allekirjoitettu
+samalla avaimella:
+
+```
+Allekirjoittaja:    CN=Saakortit
+Varmenteen SHA-256: 3b98becbcdbafc7f3a0075fc3a3c5dedaff71cc5daa742e66590344e1c0e5ef9
+```
+
+## Palaute
+
+Avaa [issue](https://github.com/19115953/saakortit-android/issues) (vaatii GitHub-tilin)
+tai kerro suoraan sovelluksen jakajalle. Kerro puhelimen malli, Android-versio ja
+mieluiten kuvakaappaus.
+
+---
+
+## In English
+
+A home-screen weather widget for Finland. Each widget shows one place with one
+view (now / hourly / 3 days / 10 days), and you can add several widgets for the same
+place. Data: the nearest weather station's observation plus FMI's edited forecast, from
+the **Finnish Meteorological Institute's open data** (CC BY 4.0). **This is not an
+FMI app.** This repo only distributes the APK; the source is private.
+
+- **Download (always the latest):** <https://github.com/19115953/saakortit-android/releases/latest/download/saakortit.apk>
+- **Requires** Android 8.0+.
+- **Install:** open the APK and allow installs from your browser or file manager.
+  Google Play Protect will likely warn that it doesn't know the app: tap *More
+  details* → *Install without scanning*. Then long-press the home screen →
+  *Widgets* → **Sääkortit**, drag it out, and pick the place and view.
+- **Change settings:** long-press the widget → pencil (Android 12+).
+- **Privacy:** it only talks to `opendata.fmi.fi`. Location is used only when you tap
+  "use current location" during setup: one coarse fix, rounded to ~1 km. No ads,
+  no analytics.

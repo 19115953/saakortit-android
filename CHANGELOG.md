@@ -1,5 +1,15 @@
 # Muutokset / Changelog
 
+## 0.4.0 – 2026-11-28
+
+- **Seuraavat päivät kellon alla:** kun widget on korkeampi kuin kello tarvitsee, kellon
+  alle tulevat seuraavat 3–4 päivää (huomisesta alkaen): päivä, symboli, ylin ja alin
+  lämpötila. Koko widgetin alue on nyt käytössä.
+- Läpinäkyvällä taustalla otsikon lämpötila on valkoinen, jotta se erottuu taustakuvasta.
+
+*When the widget is taller than the clock needs, the next 3–4 days (from tomorrow) show under
+the clock. With the transparent background the header temperature is white.*
+
 ## 0.3.0 – 2026-11-28
 
 - **Palkkien väri liukuu nykyhetkestä ennusteeseen:** keskirenkaan kohdalla nykyisen

@@ -18,6 +18,10 @@ lähdekoodi on erillisessä yksityisessä repossa.
 
 *Kuvakaappaukset versioista 0.3.0 ja 0.2.0 (Android-emulaattori, 28.11.2026).*
 
+<img src="screenshots/saakello-paivat.png" width="300" alt="Korkea sääkello-widget läpinäkyvällä taustalla: kellon alla seuraavat neljä päivää symboleineen ja lämpötiloineen">
+
+*Korkea widget (0.4.0): kellon alle mahtuvat seuraavat päivät.*
+
 ### Sääkellon lukeminen
 
 - Kello kattaa seuraavat 12 tuntia. **Nuolenkärki** reunalla on nyt, ja siitä edetään

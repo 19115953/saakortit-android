@@ -1,5 +1,17 @@
 # Muutokset / Changelog
 
+## 0.7.0 – 2026-12-05
+
+- **Ilman verkkoa:** nykyhetken nuoli kääntyy nyt, vaikka puhelin olisi ilman verkkoa. Widget
+  piirretään uudelleen 5 minuutin välein, eikä se enää odota uusia säätietoja.
+- Kun yhteyttä Ilmatieteen laitokseen ei ole ollut 5 minuuttiin, lämpötilan paikalla on **?**,
+  tuulinuoli ja tuntuu-lämpötila jäävät pois, ja alarivillä lukee ”Ei yhteyttä klo … alkaen”.
+  Kun verkko palaa, tiedot haetaan heti.
+
+*Offline: the now arrow keeps turning (redrawn every 5 minutes without the network). After 5
+minutes without a connection to FMI the temperature is shown as "?", and the wind arrow and
+feels-like temperature are hidden. Data is fetched again as soon as the network is back.*
+
 ## 0.6.2 – 2026-12-04
 
 - **Korjaus:** kellon sauma (kapea tyhjä sektori, jossa on 12 tunnin loppuaika) oli tasatunnin

@@ -1,5 +1,16 @@
 # Muutokset / Changelog
 
+## 0.8.0 – 2026-12-26
+
+- **Lumensyvyys:** talvella havaintorivin alussa näkyy lumen syvyys, esim. ”lumi 35 cm ·
+  Havainto 21:50 · Sodankylä Tähtelä”. Se tulee lähimmältä asemalta, joka mittaa lunta (kaikki
+  eivät mittaa). Kun maassa ei ole lunta, sitä ei näytetä. Ilman verkkoa se jää pois, kuten
+  muutkin havainnot.
+
+*Snow depth: in winter the observation line starts with the snow depth, e.g. "lumi 35 cm", from
+the nearest station that measures snow (not all do). Not shown when there is no snow on the
+ground, or while offline.*
+
 ## 0.7.0 – 2026-12-05
 
 - **Ilman verkkoa:** nykyhetken nuoli kääntyy nyt, vaikka puhelin olisi ilman verkkoa. Widget
